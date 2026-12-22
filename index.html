@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YH552KHZME"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-YH552KHZME',{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prava 777 – haydovchilik imtihoniga tayyorlaning</title>
@@ -86,17 +88,20 @@ footer{border-top:1px solid var(--line);padding:22px 0 110px;color:var(--soft);f
     <h2>Birinchi biletni bugun yeching</h2>
     <p>Ilovani o'rnating va darrov boshlang. Sinov muddatidan keyin Telegram orqali kirasiz.</p>
     <a class="btn get" href="#tanlash">Ilovani yuklab olish</a>
-    <p id="tanlash" class="pick">Telefoningizni tanlang: <a href="https://apps.apple.com/app/id6809177447">iPhone</a> yoki <a href="https://play.google.com/store/apps/details?id=com.oqdevpy.avtotest_tayyorlov">Android</a></p>
+    <p id="tanlash" class="pick">Telefoningizni tanlang: <a href="https://apps.apple.com/app/id6809177447">iPhone</a> yoki <a href="https://play.google.com/store/apps/details?id=com.oqdevpy.avtotest_tayyorlov&amp;referrer=utm_source%3Dprava777_sayt%26utm_medium%3Dlanding">Android</a></p>
   </section>
 </main>
-<footer><div class="wrap">Prava 777 – Avtotest 2026. App Store – Apple Inc., Google Play – Google LLC savdo belgisi.</div></footer>
+<footer><div class="wrap">Prava 777 – Avtotest 2026. App Store – Apple Inc., Google Play – Google LLC savdo belgisi.<br>Sayt tashrif va tugma bosilishini hisoblash uchun Google Analytics va cookie fayllaridan foydalanadi.</div></footer>
 <div class="sticky"><a class="btn get" href="#tanlash">Ilovani yuklab olish</a></div>
 <script>
 document.getElementById('grid').innerHTML=Array.from({length:60},function(_,i){return '<i>'+(i+1)+'</i>'}).join('');
 var u=navigator.userAgent,c=document.documentElement.classList,link='';
-if(/Android/i.test(u)){c.add('is-android');link='https://play.google.com/store/apps/details?id=com.oqdevpy.avtotest_tayyorlov'}
+if(/Android/i.test(u)){c.add('is-android');link='https://play.google.com/store/apps/details?id=com.oqdevpy.avtotest_tayyorlov&referrer=utm_source%3Dprava777_sayt%26utm_medium%3Dlanding'}
 else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)){c.add('is-ios');link='https://apps.apple.com/app/id6809177447'}
 if(link)document.querySelectorAll('.get').forEach(function(a){a.href=link});
+document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;
+ if(a.hostname==='apps.apple.com')gtag('event','yuklash_iphone');
+ else if(a.hostname==='play.google.com')gtag('event','yuklash_android')});
 </script>
 </body>
 </html>
